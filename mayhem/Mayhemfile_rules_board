@@ -1,0 +1,9 @@
+project: savantenvs/KataGo
+target: rules-board
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rules-board/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_rules_board
+    libfuzzer: true
+    timeout: 10

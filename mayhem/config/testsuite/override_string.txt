@@ -1,0 +1,1 @@
+maxVisits=100, numSearchThreads=2, rules=japanese, logDir=x

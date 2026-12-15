@@ -1,0 +1,9 @@
+project: savantenvs/KataGo
+target: posejson
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/posejson/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_posejson
+    libfuzzer: true
+    timeout: 10
